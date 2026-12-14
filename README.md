@@ -25,6 +25,13 @@ Simply copy the exercise to your account, then give your favorite Octocat (Mona)
 
 [![](https://img.shields.io/badge/Copy%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/new?template_owner=skills&template_name=introduction-to-github&owner=%40me&name=skills-introduction-to-github&description=Exercise:+Introduction+to+GitHub&visibility=public)
 
+### Nie wiesz, od czego zacząć? (po polsku)
+
+1. Kliknij **Copy Exercise** powyżej, wybierz swoje konto i utwórz kopię ćwiczenia. Zalecane jest publiczne repozytorium.
+2. Otwórz utworzoną kopię, odczekaj około 20 sekund i odśwież stronę.
+3. Kliknij kartę **Issues** i otwórz zadanie ćwiczenia. Znajdziesz tam instrukcje — wykonuj je po kolei i poczekaj na komentarz z następnym krokiem.
+4. Gdy instrukcja poprosi o zmianę w repozytorium, przejdź do karty **Code**. Pierwsze zadanie poprowadzi Cię przez utworzenie gałęzi `my-first-branch`.
+
 <details>
 <summary>Having trouble? 🤷</summary><br/>
 
